@@ -23,7 +23,7 @@ I přesto, že je v dnešní době vytvoření kvalitní webové prezentace otá
 * Rezervace + objednání jídla domů/s sebou 
 * Kontrola obsazenosti pro rezervace 
 * Integrace s Restu, Yelp, TripAdvisor nebo jinými 
-* Podpora řetězců a sdružených restaurací (příklad: 4 restaurace, 1 majitel, 1 systém s rozcestníkem) === 
+* Podpora řetězců a sdružených restaurací (příklad: 4 restaurace, 1 majitel, 1 systém s rozcestníkem) 
 ### Připravit do budoucna (např. v rámci SP2) na:
 * Mobilní aplikace 
 * Registr restaurací s pokročilým vyhledáváním a porovnáváním 
