@@ -3,7 +3,7 @@ Tento projekt si klade za cíl vytvořit opensource CMS pro restaurační zaří
 I přesto, že je v dnešní době vytvoření kvalitní webové prezentace otázkou několika kliknutí, se stále určitě i vy setkáváte s problémem, že restaurace nemají kvalitní nebo vůbec žádné webové stránky s nabídkou. Velice často jsou stránky nepřehledné a obsahují jídelní lístek jako PDF nebo v horším případě jako obrázek a to znemožňuje ajťákům si napsat jednoduché skripty a aplikace pro zjišťování nabídky oblíbených restaurací v okolí zaměstnání (jako je například ​[obedar.fit.cvut.cz](http://www.obedar.fit.cvut.cz)). Existují sice služby pro restaurace, které sice toto řeší a zároveň pomáhají s propagací, ale pro řadu restaurací nejsou tyto systémy finančně dostupné či dostatečně flexibilní. 
 
 ## Členové týmu
-* **Supervizor** - ​Ing. Marek Suchánek
+* **Supervizor** - [​Ing. Marek Suchánek](http://suchanek.cloud/)
 * **Vedoucí** - Michaela Tauchmanová _"tauchmi1"_ 
 * **Asistentka vedoucí** - Eliška Forštová _"forsteli"_ 
 * **Programátor** - Tomáš Vlk _"vlktoma5"_ 
