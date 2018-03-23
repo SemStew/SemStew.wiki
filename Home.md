@@ -28,4 +28,4 @@ I přesto, že je v dnešní době vytvoření kvalitní webové prezentace otá
 * Mobilní aplikace 
 * Registr restaurací s pokročilým vyhledáváním a porovnáváním 
 
-##[Průběh projektu](http://www.github.com/SemStew/SemStew/wiki/Průběh-projektu-SemStew)
+### [Průběh projektu](http://www.github.com/SemStew/SemStew/wiki/Průběh-projektu-SemStew)
