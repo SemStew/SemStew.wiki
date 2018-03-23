@@ -1,3 +1,4 @@
+# SemStew - Semantický CMS pro restaurační zařízení
 ## [1. iterace (1.- 5. týden)/(2.-6. týden)](https://github.com/SemStew/SemStew/wiki/1.-Iterace)
 V rámci našeho týmu jsme zvládnuli první iteraci odevzdat na konci 5. týdne semestru.
 TBBT
