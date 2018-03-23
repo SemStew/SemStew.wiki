@@ -3,8 +3,8 @@
 V rámci našeho týmu jsme zvládnuli první iteraci odevzdat na konci 5. týdne semestru.
 TBBT
 
-## 2. iterace
+## 2. iterace (5.-9. týden)/(6. - 10. týden)
 TBBT
 
-## 3. iterace
+## 3. iterace (9.-11. týden)/(10. - 12. týden)
 TBBT
