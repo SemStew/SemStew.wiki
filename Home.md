@@ -29,5 +29,5 @@ I přesto, že je v dnešní době vytvoření kvalitní webové prezentace otá
 * Registr restaurací s pokročilým vyhledáváním a porovnáváním 
 
 ## Odkazy
-* [Průběh projektu](http://www.github.com/SemStew/SemStew/wiki/Průběh-projektu-SemStew)
+* [Průběh projektu](http://www.github.com/SemStew/SemStew/wiki/Průběh-projektu)
 * [Dokumentace k projektu](https://github.com/SemStew/SemStew/wiki/Dokumentace)
