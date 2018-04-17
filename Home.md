@@ -32,3 +32,4 @@ Pozice | Jméno | Username
 
 ## Odkazy
 * [Průběh projektu](http://www.github.com/SemStew/SemStew/wiki/Průběh-projektu)
+* [Hodnocení projektu](http://www.github.com/SemStew/SemStew/wiki/Hodnocení-projektu)
