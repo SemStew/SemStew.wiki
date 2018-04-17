@@ -1,4 +1,5 @@
-Seznam veškeré dokumentace k projektu SemStew CMS
+Seznam veškeré dokumentace k projektu SemStew CMS:
+
 Iterace | Dokumentace
 ------------ | ------------
 1 | [Analytická dokumentace](https://github.com/SemStew/SemStew/blob/master/analyticka_dokumentace.pdf) 
