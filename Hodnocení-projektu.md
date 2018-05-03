@@ -5,4 +5,4 @@ Iterace | Dokumentace | tauchmi1 | forsteli | vlktoma5 | smolidav | cicvatom | Z
 1 | [Analytická dokumentace](https://github.com/SemStew/SemStew/blob/master/analyticka_dokumentace.pdf) | +1 | +2 | -1 | -1 | -1 | 14 | 0 | +1
 2 | [Návrh architektury a databázový model](https://github.com/SemStew/SemStew/blob/master/navrh_architektury_a_databazovy_model.pdf)  | 0 | 0 | 0 | 0 | 0 | 8 | +2 | 0
 3 | TBD | | | | | | | |
-Celkem:| - | 25 | 26 | 24 | 24 | 24 | - | - | -
+Celkem:| - | 25 | 26 | 24 | 24 | 24 | 22 | +2 | +1
