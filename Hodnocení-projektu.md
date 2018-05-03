@@ -3,5 +3,5 @@
 Iterace | Dokumentace | tauchmi1 | forsteli | vlktoma5 | smolidav | cicvatom | Získané body | Nástroje | Bonus
 ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------
 1 | [Analytická dokumentace](https://github.com/SemStew/SemStew/blob/master/analyticka_dokumentace.pdf) | +1 | +2 | -1 | -1 | -1 | 14 | 0 | +1
-2 | [Návrh architektury a databázový model](https://github.com/SemStew/SemStew/blob/master/navrh_architektury_a_databazovy_model.pdf)  | 0 | 0 | 0 | 0 | 0 | | |
+2 | [Návrh architektury a databázový model](https://github.com/SemStew/SemStew/blob/master/navrh_architektury_a_databazovy_model.pdf)  | 0 | 0 | 0 | 0 | 0 | 8 | +2 |
 3 | TBD | | | | | | | |
