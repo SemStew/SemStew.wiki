@@ -6,4 +6,4 @@ V rámci našeho týmu jsme zvládnuli 1. iteraci odevzdat na konci 5. týdne se
 V rámci našeho týmu jsme zvládnuli 2. iteraci odevzdat až v 10. týdnu semestru a to konkrétně 1.5.2018.
 
 ## [3. iterace (9.-11. týden)/(10. - 12. týden)](https://github.com/SemStew/SemStew/wiki/3.-Iterace)
-TBBT
+V rámci našeho týmu jsme zvládnuli 3. iteraci odevzdat až ve 13. týdnu semestru a to konkrétně 20.5.2018.
