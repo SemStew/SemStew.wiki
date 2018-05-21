@@ -7,4 +7,4 @@ Iterace | Dokumentace | tauchmi1 | forsteli | vlktoma5 | smolidav | cicvatom | Z
 3 | [Návrhová dokumentace - detailní design](https://github.com/SemStew/SemStew/blob/master/navrhova_dokumentace_detailni_design.pdf) | +1 | 0 | +6 | -1 | -6 | 12 | 3 | 3
 3 | [Instalační příručka](https://github.com/SemStew/SemStew/blob/master/instalacni_prirucka.pdf) | - | - | - | - | - | - | - | -
 3 | [Vygenerovaná dokumentace z kódu](https://github.com/SemStew/SemStew/tree/master/Documentation) | - | - | - | - | - | - | - | -
-Celkem:| - | 45 | 46 | 48 | 41 | 36 | 34 | +5 | +4
+Celkem:| - | 45 | 45 | 48 | 41 | 36 | 34 | +5 | +4
